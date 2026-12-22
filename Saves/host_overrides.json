@@ -1,0 +1,5 @@
+{
+  "https://ss4.scej-network.jp:20443": "https://game.supermedo.com",
+  "https://bb-playlog-prod.s3.amazonaws.com:443": "https://game.supermedo.com:18671",
+  "https://bb-playlog-test.s3.amazonaws.com:443": "https://game.supermedo.com:18671"
+}
